@@ -1,0 +1,305 @@
+{
+  "weights": [
+    1.0,
+    0.9818,
+    0.7924,
+    0.2978,
+    0.2462,
+    0.0707
+  ],
+  "curve": [
+    205,
+    205,
+    205,
+    205,
+    207,
+    209,
+    209,
+    209,
+    209,
+    209,
+    209,
+    209,
+    209,
+    209,
+    209,
+    209
+  ],
+  "dev": 238,
+  "test": 341,
+  "methods": {
+    "rules": {
+      "label": "核心规则",
+      "n": 341,
+      "known": 240,
+      "answered": 69,
+      "hits": 49,
+      "wrong": 20,
+      "false": 19,
+      "correct": 131,
+      "accuracy": 38.42,
+      "recall": 20.42,
+      "coverage": 20.23,
+      "risk": 28.99,
+      "false_rate": 18.81,
+      "expanded": 0.0
+    },
+    "manual": {
+      "label": "固定权重",
+      "n": 341,
+      "known": 240,
+      "answered": 148,
+      "hits": 138,
+      "wrong": 10,
+      "false": 7,
+      "correct": 232,
+      "accuracy": 68.04,
+      "recall": 57.5,
+      "coverage": 43.4,
+      "risk": 6.76,
+      "false_rate": 6.93,
+      "expanded": 9.75
+    },
+    "literal": {
+      "label": "去语义引导",
+      "n": 341,
+      "known": 240,
+      "answered": 30,
+      "hits": 30,
+      "wrong": 0,
+      "false": 0,
+      "correct": 131,
+      "accuracy": 38.42,
+      "recall": 12.5,
+      "coverage": 8.8,
+      "risk": 0.0,
+      "false_rate": 0.0,
+      "expanded": 0.84
+    },
+    "raw": {
+      "label": "去原型校准",
+      "n": 341,
+      "known": 240,
+      "answered": 199,
+      "hits": 173,
+      "wrong": 26,
+      "false": 19,
+      "correct": 255,
+      "accuracy": 74.78,
+      "recall": 72.08,
+      "coverage": 58.36,
+      "risk": 13.07,
+      "false_rate": 18.81,
+      "expanded": 9.78
+    },
+    "no_contrast": {
+      "label": "去对比检索",
+      "n": 341,
+      "known": 240,
+      "answered": 200,
+      "hits": 168,
+      "wrong": 32,
+      "false": 25,
+      "correct": 244,
+      "accuracy": 71.55,
+      "recall": 70.0,
+      "coverage": 58.65,
+      "risk": 16.0,
+      "false_rate": 24.75,
+      "expanded": 9.74
+    },
+    "open": {
+      "label": "去拒答",
+      "n": 341,
+      "known": 240,
+      "answered": 336,
+      "hits": 211,
+      "wrong": 125,
+      "false": 96,
+      "correct": 216,
+      "accuracy": 63.34,
+      "recall": 87.92,
+      "coverage": 98.53,
+      "risk": 37.2,
+      "false_rate": 95.05,
+      "expanded": 9.74
+    },
+    "uniform": {
+      "label": "一致代价",
+      "n": 341,
+      "known": 240,
+      "answered": 208,
+      "hits": 180,
+      "wrong": 28,
+      "false": 21,
+      "correct": 260,
+      "accuracy": 76.25,
+      "recall": 75.0,
+      "coverage": 61.0,
+      "risk": 13.46,
+      "false_rate": 20.79,
+      "expanded": 12.45
+    },
+    "full": {
+      "label": "完整方法",
+      "n": 341,
+      "known": 240,
+      "answered": 208,
+      "hits": 180,
+      "wrong": 28,
+      "false": 21,
+      "correct": 260,
+      "accuracy": 76.25,
+      "recall": 75.0,
+      "coverage": 61.0,
+      "risk": 13.46,
+      "false_rate": 20.79,
+      "expanded": 9.74
+    }
+  },
+  "groups": {
+    "改写": {
+      "n": 66,
+      "known": 66,
+      "answered": 50,
+      "hits": 49,
+      "wrong": 1,
+      "false": 0,
+      "correct": 49,
+      "accuracy": 74.24,
+      "recall": 74.24,
+      "coverage": 75.76,
+      "risk": 2.0,
+      "false_rate": null,
+      "expanded": 9.02
+    },
+    "标准": {
+      "n": 30,
+      "known": 30,
+      "answered": 30,
+      "hits": 30,
+      "wrong": 0,
+      "false": 0,
+      "correct": 30,
+      "accuracy": 100.0,
+      "recall": 100.0,
+      "coverage": 100.0,
+      "risk": 0.0,
+      "false_rate": null,
+      "expanded": 9.57
+    },
+    "噪声": {
+      "n": 144,
+      "known": 144,
+      "answered": 107,
+      "hits": 101,
+      "wrong": 6,
+      "false": 0,
+      "correct": 101,
+      "accuracy": 70.14,
+      "recall": 70.14,
+      "coverage": 74.31,
+      "risk": 5.61,
+      "false_rate": null,
+      "expanded": 10.67
+    },
+    "不足": {
+      "n": 23,
+      "known": 0,
+      "answered": 0,
+      "hits": 0,
+      "wrong": 0,
+      "false": 0,
+      "correct": 23,
+      "accuracy": 100.0,
+      "recall": null,
+      "coverage": 0.0,
+      "risk": null,
+      "false_rate": 0.0,
+      "expanded": 5.87
+    },
+    "冲突": {
+      "n": 59,
+      "known": 0,
+      "answered": 20,
+      "hits": 0,
+      "wrong": 20,
+      "false": 20,
+      "correct": 39,
+      "accuracy": 66.1,
+      "recall": null,
+      "coverage": 33.9,
+      "risk": 100.0,
+      "false_rate": 33.9,
+      "expanded": 10.88
+    },
+    "矛盾": {
+      "n": 12,
+      "known": 0,
+      "answered": 1,
+      "hits": 0,
+      "wrong": 1,
+      "false": 1,
+      "correct": 11,
+      "accuracy": 91.67,
+      "recall": null,
+      "coverage": 8.33,
+      "risk": 100.0,
+      "false_rate": 8.33,
+      "expanded": 8.83
+    },
+    "域外": {
+      "n": 7,
+      "known": 0,
+      "answered": 0,
+      "hits": 0,
+      "wrong": 0,
+      "false": 0,
+      "correct": 7,
+      "accuracy": 100.0,
+      "recall": null,
+      "coverage": 0.0,
+      "risk": null,
+      "false_rate": 0.0,
+      "expanded": 2.86
+    }
+  },
+  "mapping_errors": {
+    "振幅突然变大": [
+      "v",
+      "a"
+    ],
+    "输送减速": [
+      "s",
+      "a"
+    ],
+    "皮带走得慢": [
+      "s",
+      "u"
+    ],
+    "物料堆得过多": [
+      "w",
+      "z"
+    ],
+    "滚筒空转皮带不走": [
+      "p",
+      "u"
+    ],
+    "皮带松了": [
+      "t",
+      "d"
+    ],
+    "输送带没有绷紧": [
+      "t",
+      "d"
+    ],
+    "链路断了": [
+      "c",
+      "z"
+    ],
+    "标签卷曲": [
+      "z",
+      "a"
+    ]
+  }
+}

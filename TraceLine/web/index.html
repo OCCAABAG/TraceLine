@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TraceLine · 输送线故障推理</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="wrap top">
+<div class="brand"><svg width="34" height="34" viewBox="0 0 34 34" fill="none">
+<rect width="34" height="34" rx="9" fill="#4de2bf"/><path d="M5 18H11L15 8L20 26L24 15H29" stroke="#122936" stroke-width="3" stroke-linejoin="round"/></svg>TraceLine</div>
+<nav><button class="on" data-tab="desk">推理工作台</button><button data-tab="experiments">对比实验</button><button data-tab="library">知识库</button></nav>
+<span class="local"><i></i>本地运行</span>
+</div></header>
+<main class="wrap">
+<div id="error" role="alert" hidden></div>
+<section id="desk">
+<div class="title"><div><h1>输送线故障推理</h1><p>从观测信号追踪设备影响路径，检查证据能否支持单一结论。</p></div>
+<span class="mono">A* SEARCH　/　GA　/　QWEN</span></div>
+<div class="columns">
+<article class="entry">
+<h2><span>01</span> 观测记录 <button id="clear" class="plain">清空</button></h2>
+<p>用逗号分开短语。否定项以“未见”开头。</p>
+<textarea maxlength="500" aria-label="观测记录" id="query" placeholder="例如，振动异常，轴承温度升高"></textarea>
+<button id="infer" aria-label="开始推理" class="primary">开始推理　 →</button>
+<h3>载入样例</h3><div id="examples"></div>
+<h3>添加标准信号</h3><div id="signals"></div>
+</article>
+<div id="out" aria-live="polite"></div>
+</div></section>
+<section id="experiments" hidden></section>
+<section id="library" hidden></section>
+<footer>教学仿真　/　数据由规则合成，仅供算法验证。　　推理服务在本机运行，输入不会上传。</footer>
+</main><script src="/app.js"></script></body></html>
+

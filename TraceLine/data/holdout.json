@@ -1,0 +1,952 @@
+[
+  {
+    "id": "hold-001",
+    "text": "振动幅度超标，轴承温度过高",
+    "kind": "单类",
+    "gold": "F01",
+    "method": "full",
+    "pred": "F01",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-002",
+    "text": "振动幅度超标，轴承有噪音",
+    "kind": "单类",
+    "gold": "F01",
+    "method": "full",
+    "pred": "F01",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-003",
+    "text": "振动幅度超标，润滑油不足",
+    "kind": "单类",
+    "gold": "F01",
+    "method": "full",
+    "pred": "F01",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-004",
+    "text": "轴承温度过高，轴承有噪音",
+    "kind": "单类",
+    "gold": "F01",
+    "method": "full",
+    "pred": "F01",
+    "correct": 1,
+    "expanded": 7
+  },
+  {
+    "id": "hold-005",
+    "text": "轴承温度过高，润滑油不足",
+    "kind": "单类",
+    "gold": "F01",
+    "method": "full",
+    "pred": "F01",
+    "correct": 1,
+    "expanded": 7
+  },
+  {
+    "id": "hold-006",
+    "text": "轴承有噪音，润滑油不足",
+    "kind": "单类",
+    "gold": "F01",
+    "method": "full",
+    "pred": "F01",
+    "correct": 1,
+    "expanded": 7
+  },
+  {
+    "id": "hold-007",
+    "text": "振动幅度超标，轴承温度过高，轴承有噪音",
+    "kind": "单类",
+    "gold": "F01",
+    "method": "full",
+    "pred": "F01",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-008",
+    "text": "振动幅度超标，轴承温度过高，润滑油不足",
+    "kind": "单类",
+    "gold": "F01",
+    "method": "full",
+    "pred": "F01",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-009",
+    "text": "振动幅度超标，轴承有噪音，润滑油不足",
+    "kind": "单类",
+    "gold": "F01",
+    "method": "full",
+    "pred": "F01",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-010",
+    "text": "轴承温度过高，轴承有噪音，润滑油不足",
+    "kind": "单类",
+    "gold": "F01",
+    "method": "full",
+    "pred": "F01",
+    "correct": 1,
+    "expanded": 7
+  },
+  {
+    "id": "hold-011",
+    "text": "驱动电流超标，电机外壳过热",
+    "kind": "单类",
+    "gold": "F02",
+    "method": "full",
+    "pred": "F02",
+    "correct": 1,
+    "expanded": 11
+  },
+  {
+    "id": "hold-012",
+    "text": "驱动电流超标，带速变慢",
+    "kind": "单类",
+    "gold": "F02",
+    "method": "full",
+    "pred": "F02",
+    "correct": 1,
+    "expanded": 9
+  },
+  {
+    "id": "hold-013",
+    "text": "驱动电流超标，输送负荷升高",
+    "kind": "单类",
+    "gold": "F02",
+    "method": "full",
+    "pred": "F02",
+    "correct": 1,
+    "expanded": 11
+  },
+  {
+    "id": "hold-014",
+    "text": "电机外壳过热，带速变慢",
+    "kind": "单类",
+    "gold": "F02",
+    "method": "full",
+    "pred": "F02",
+    "correct": 1,
+    "expanded": 9
+  },
+  {
+    "id": "hold-015",
+    "text": "电机外壳过热，输送负荷升高",
+    "kind": "单类",
+    "gold": "F02",
+    "method": "full",
+    "pred": "F02",
+    "correct": 1,
+    "expanded": 6
+  },
+  {
+    "id": "hold-016",
+    "text": "带速变慢，输送负荷升高",
+    "kind": "单类",
+    "gold": "F02",
+    "method": "full",
+    "pred": "F02",
+    "correct": 1,
+    "expanded": 9
+  },
+  {
+    "id": "hold-017",
+    "text": "驱动电流超标，电机外壳过热，带速变慢",
+    "kind": "单类",
+    "gold": "F02",
+    "method": "full",
+    "pred": "F02",
+    "correct": 1,
+    "expanded": 9
+  },
+  {
+    "id": "hold-018",
+    "text": "驱动电流超标，电机外壳过热，输送负荷升高",
+    "kind": "单类",
+    "gold": "F02",
+    "method": "full",
+    "pred": "F02",
+    "correct": 1,
+    "expanded": 11
+  },
+  {
+    "id": "hold-019",
+    "text": "驱动电流超标，带速变慢，输送负荷升高",
+    "kind": "单类",
+    "gold": "F02",
+    "method": "full",
+    "pred": "F02",
+    "correct": 1,
+    "expanded": 9
+  },
+  {
+    "id": "hold-020",
+    "text": "电机外壳过热，带速变慢，输送负荷升高",
+    "kind": "单类",
+    "gold": "F02",
+    "method": "full",
+    "pred": "F02",
+    "correct": 1,
+    "expanded": 9
+  },
+  {
+    "id": "hold-021",
+    "text": "带速变慢，输送皮带出现打滑",
+    "kind": "单类",
+    "gold": "F03",
+    "method": "full",
+    "pred": "F03",
+    "correct": 1,
+    "expanded": 9
+  },
+  {
+    "id": "hold-022",
+    "text": "带速变慢，皮带张紧力不足",
+    "kind": "单类",
+    "gold": "F03",
+    "method": "full",
+    "pred": "F03",
+    "correct": 1,
+    "expanded": 9
+  },
+  {
+    "id": "hold-023",
+    "text": "带速变慢，皮带向右偏移",
+    "kind": "单类",
+    "gold": "F03",
+    "method": "full",
+    "pred": "F03",
+    "correct": 1,
+    "expanded": 9
+  },
+  {
+    "id": "hold-024",
+    "text": "输送皮带出现打滑，皮带张紧力不足",
+    "kind": "单类",
+    "gold": "F03",
+    "method": "full",
+    "pred": "F03",
+    "correct": 1,
+    "expanded": 3
+  },
+  {
+    "id": "hold-025",
+    "text": "输送皮带出现打滑，皮带向右偏移",
+    "kind": "单类",
+    "gold": "F03",
+    "method": "full",
+    "pred": "F03",
+    "correct": 1,
+    "expanded": 3
+  },
+  {
+    "id": "hold-026",
+    "text": "皮带张紧力不足，皮带向右偏移",
+    "kind": "单类",
+    "gold": "F03",
+    "method": "full",
+    "pred": "F03",
+    "correct": 1,
+    "expanded": 3
+  },
+  {
+    "id": "hold-027",
+    "text": "带速变慢，输送皮带出现打滑，皮带张紧力不足",
+    "kind": "单类",
+    "gold": "F03",
+    "method": "full",
+    "pred": "F03",
+    "correct": 1,
+    "expanded": 9
+  },
+  {
+    "id": "hold-028",
+    "text": "带速变慢，输送皮带出现打滑，皮带向右偏移",
+    "kind": "单类",
+    "gold": "F03",
+    "method": "full",
+    "pred": "F03",
+    "correct": 1,
+    "expanded": 9
+  },
+  {
+    "id": "hold-029",
+    "text": "带速变慢，皮带张紧力不足，皮带向右偏移",
+    "kind": "单类",
+    "gold": "F03",
+    "method": "full",
+    "pred": "F03",
+    "correct": 1,
+    "expanded": 9
+  },
+  {
+    "id": "hold-030",
+    "text": "输送皮带出现打滑，皮带张紧力不足，皮带向右偏移",
+    "kind": "单类",
+    "gold": "F03",
+    "method": "full",
+    "pred": "F03",
+    "correct": 1,
+    "expanded": 3
+  },
+  {
+    "id": "hold-031",
+    "text": "温度数据丢失，温度传感器不在线",
+    "kind": "单类",
+    "gold": "F04",
+    "method": "full",
+    "pred": "F04",
+    "correct": 1,
+    "expanded": 6
+  },
+  {
+    "id": "hold-032",
+    "text": "温度数据丢失，温度显示不稳定",
+    "kind": "单类",
+    "gold": "F04",
+    "method": "full",
+    "pred": "F04",
+    "correct": 1,
+    "expanded": 6
+  },
+  {
+    "id": "hold-033",
+    "text": "温度数据丢失，设备通信掉线",
+    "kind": "单类",
+    "gold": "F04",
+    "method": "full",
+    "pred": "F04",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-034",
+    "text": "温度传感器不在线，温度显示不稳定",
+    "kind": "单类",
+    "gold": "F04",
+    "method": "full",
+    "pred": "F04",
+    "correct": 1,
+    "expanded": 6
+  },
+  {
+    "id": "hold-035",
+    "text": "温度传感器不在线，设备通信掉线",
+    "kind": "单类",
+    "gold": "F04",
+    "method": "full",
+    "pred": "F04",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-036",
+    "text": "温度显示不稳定，设备通信掉线",
+    "kind": "单类",
+    "gold": "F04",
+    "method": "full",
+    "pred": "F04",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-037",
+    "text": "温度数据丢失，温度传感器不在线，温度显示不稳定",
+    "kind": "单类",
+    "gold": "F04",
+    "method": "full",
+    "pred": "F04",
+    "correct": 1,
+    "expanded": 6
+  },
+  {
+    "id": "hold-038",
+    "text": "温度数据丢失，温度传感器不在线，设备通信掉线",
+    "kind": "单类",
+    "gold": "F04",
+    "method": "full",
+    "pred": "F04",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-039",
+    "text": "温度数据丢失，温度显示不稳定，设备通信掉线",
+    "kind": "单类",
+    "gold": "F04",
+    "method": "full",
+    "pred": "F04",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-040",
+    "text": "温度传感器不在线，温度显示不稳定，设备通信掉线",
+    "kind": "单类",
+    "gold": "F04",
+    "method": "full",
+    "pred": "F04",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-041",
+    "text": "收到紧急停止信号，安全防护门未关闭",
+    "kind": "单类",
+    "gold": "F05",
+    "method": "full",
+    "pred": "F05",
+    "correct": 1,
+    "expanded": 6
+  },
+  {
+    "id": "hold-042",
+    "text": "收到紧急停止信号，联锁指示灯报警",
+    "kind": "单类",
+    "gold": "F05",
+    "method": "full",
+    "pred": "F05",
+    "correct": 1,
+    "expanded": 6
+  },
+  {
+    "id": "hold-043",
+    "text": "收到紧急停止信号，设备通信掉线",
+    "kind": "单类",
+    "gold": "F05",
+    "method": "full",
+    "pred": "F05",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-044",
+    "text": "安全防护门未关闭，联锁指示灯报警",
+    "kind": "单类",
+    "gold": "F05",
+    "method": "full",
+    "pred": "F05",
+    "correct": 1,
+    "expanded": 6
+  },
+  {
+    "id": "hold-045",
+    "text": "安全防护门未关闭，设备通信掉线",
+    "kind": "单类",
+    "gold": "F05",
+    "method": "full",
+    "pred": "F05",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-046",
+    "text": "联锁指示灯报警，设备通信掉线",
+    "kind": "单类",
+    "gold": "F05",
+    "method": "full",
+    "pred": "F05",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-047",
+    "text": "收到紧急停止信号，安全防护门未关闭，联锁指示灯报警",
+    "kind": "单类",
+    "gold": "F05",
+    "method": "full",
+    "pred": "F05",
+    "correct": 1,
+    "expanded": 6
+  },
+  {
+    "id": "hold-048",
+    "text": "收到紧急停止信号，安全防护门未关闭，设备通信掉线",
+    "kind": "单类",
+    "gold": "F05",
+    "method": "full",
+    "pred": "F05",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-049",
+    "text": "收到紧急停止信号，联锁指示灯报警，设备通信掉线",
+    "kind": "单类",
+    "gold": "F05",
+    "method": "full",
+    "pred": "F05",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-050",
+    "text": "安全防护门未关闭，联锁指示灯报警，设备通信掉线",
+    "kind": "单类",
+    "gold": "F05",
+    "method": "full",
+    "pred": "F05",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-051",
+    "text": "振动幅度超标，驱动电流超标",
+    "kind": "单类",
+    "gold": "F06",
+    "method": "full",
+    "pred": "F06",
+    "correct": 1,
+    "expanded": 11
+  },
+  {
+    "id": "hold-052",
+    "text": "振动幅度超标，转轴沿轴线移动",
+    "kind": "单类",
+    "gold": "F06",
+    "method": "full",
+    "pred": "F06",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-053",
+    "text": "振动幅度超标，联轴器温度偏高",
+    "kind": "单类",
+    "gold": "F06",
+    "method": "full",
+    "pred": "F06",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-054",
+    "text": "驱动电流超标，转轴沿轴线移动",
+    "kind": "单类",
+    "gold": "F06",
+    "method": "full",
+    "pred": "F06",
+    "correct": 1,
+    "expanded": 11
+  },
+  {
+    "id": "hold-055",
+    "text": "驱动电流超标，联轴器温度偏高",
+    "kind": "单类",
+    "gold": "F06",
+    "method": "full",
+    "pred": "F06",
+    "correct": 1,
+    "expanded": 11
+  },
+  {
+    "id": "hold-056",
+    "text": "转轴沿轴线移动，联轴器温度偏高",
+    "kind": "单类",
+    "gold": "F06",
+    "method": "full",
+    "pred": "F06",
+    "correct": 1,
+    "expanded": 5
+  },
+  {
+    "id": "hold-057",
+    "text": "振动幅度超标，驱动电流超标，转轴沿轴线移动",
+    "kind": "单类",
+    "gold": "F06",
+    "method": "full",
+    "pred": "F06",
+    "correct": 1,
+    "expanded": 11
+  },
+  {
+    "id": "hold-058",
+    "text": "振动幅度超标，驱动电流超标，联轴器温度偏高",
+    "kind": "单类",
+    "gold": "F06",
+    "method": "full",
+    "pred": "F06",
+    "correct": 1,
+    "expanded": 11
+  },
+  {
+    "id": "hold-059",
+    "text": "振动幅度超标，转轴沿轴线移动，联轴器温度偏高",
+    "kind": "单类",
+    "gold": "F06",
+    "method": "full",
+    "pred": "F06",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-060",
+    "text": "驱动电流超标，转轴沿轴线移动，联轴器温度偏高",
+    "kind": "单类",
+    "gold": "F06",
+    "method": "full",
+    "pred": "F06",
+    "correct": 1,
+    "expanded": 11
+  },
+  {
+    "id": "hold-061",
+    "text": "振动幅度超标，轴承温度过高，驱动电流超标，电机外壳过热",
+    "kind": "双类",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 11
+  },
+  {
+    "id": "hold-062",
+    "text": "振动幅度超标，轴承温度过高，带速变慢，输送皮带出现打滑",
+    "kind": "双类",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 10
+  },
+  {
+    "id": "hold-063",
+    "text": "振动幅度超标，轴承温度过高，温度数据丢失，温度传感器不在线",
+    "kind": "双类",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 13
+  },
+  {
+    "id": "hold-064",
+    "text": "振动幅度超标，轴承温度过高，收到紧急停止信号，安全防护门未关闭",
+    "kind": "双类",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 13
+  },
+  {
+    "id": "hold-065",
+    "text": "轴承温度过高，轴承有噪音，驱动电流超标，转轴沿轴线移动",
+    "kind": "双类",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-066",
+    "text": "驱动电流超标，电机外壳过热，输送皮带出现打滑，皮带张紧力不足",
+    "kind": "双类",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 9
+  },
+  {
+    "id": "hold-067",
+    "text": "驱动电流超标，电机外壳过热，温度数据丢失，温度传感器不在线",
+    "kind": "双类",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-068",
+    "text": "驱动电流超标，电机外壳过热，收到紧急停止信号，安全防护门未关闭",
+    "kind": "双类",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-069",
+    "text": "电机外壳过热，带速变慢，振动幅度超标，转轴沿轴线移动",
+    "kind": "双类",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 11
+  },
+  {
+    "id": "hold-070",
+    "text": "带速变慢，输送皮带出现打滑，温度数据丢失，温度传感器不在线",
+    "kind": "双类",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 9
+  },
+  {
+    "id": "hold-071",
+    "text": "带速变慢，输送皮带出现打滑，收到紧急停止信号，安全防护门未关闭",
+    "kind": "双类",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 9
+  },
+  {
+    "id": "hold-072",
+    "text": "带速变慢，输送皮带出现打滑，振动幅度超标，驱动电流超标",
+    "kind": "双类",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 8
+  },
+  {
+    "id": "hold-073",
+    "text": "温度数据丢失，温度传感器不在线，收到紧急停止信号，安全防护门未关闭",
+    "kind": "双类",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-074",
+    "text": "温度数据丢失，温度传感器不在线，振动幅度超标，驱动电流超标",
+    "kind": "双类",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 11
+  },
+  {
+    "id": "hold-075",
+    "text": "收到紧急停止信号，安全防护门未关闭，振动幅度超标，驱动电流超标",
+    "kind": "双类",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 11
+  },
+  {
+    "id": "hold-076",
+    "text": "振动幅度超标",
+    "kind": "单条",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-077",
+    "text": "轴承温度过高",
+    "kind": "单条",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 7
+  },
+  {
+    "id": "hold-078",
+    "text": "轴承有噪音",
+    "kind": "单条",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 7
+  },
+  {
+    "id": "hold-079",
+    "text": "润滑油不足",
+    "kind": "单条",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 7
+  },
+  {
+    "id": "hold-080",
+    "text": "驱动电流超标",
+    "kind": "单条",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 11
+  },
+  {
+    "id": "hold-081",
+    "text": "电机外壳过热",
+    "kind": "单条",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 6
+  },
+  {
+    "id": "hold-082",
+    "text": "带速变慢",
+    "kind": "单条",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 9
+  },
+  {
+    "id": "hold-083",
+    "text": "输送负荷升高",
+    "kind": "单条",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 6
+  },
+  {
+    "id": "hold-084",
+    "text": "输送皮带出现打滑",
+    "kind": "单条",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 3
+  },
+  {
+    "id": "hold-085",
+    "text": "皮带张紧力不足",
+    "kind": "单条",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 3
+  },
+  {
+    "id": "hold-086",
+    "text": "皮带向右偏移",
+    "kind": "单条",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 3
+  },
+  {
+    "id": "hold-087",
+    "text": "温度数据丢失",
+    "kind": "单条",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 6
+  },
+  {
+    "id": "hold-088",
+    "text": "温度传感器不在线",
+    "kind": "单条",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 6
+  },
+  {
+    "id": "hold-089",
+    "text": "温度显示不稳定",
+    "kind": "单条",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 6
+  },
+  {
+    "id": "hold-090",
+    "text": "设备通信掉线",
+    "kind": "单条",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 12
+  },
+  {
+    "id": "hold-091",
+    "text": "收到紧急停止信号",
+    "kind": "单条",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 6
+  },
+  {
+    "id": "hold-092",
+    "text": "安全防护门未关闭",
+    "kind": "单条",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 6
+  },
+  {
+    "id": "hold-093",
+    "text": "联锁指示灯报警",
+    "kind": "单条",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 6
+  },
+  {
+    "id": "hold-094",
+    "text": "转轴沿轴线移动",
+    "kind": "单条",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 5
+  },
+  {
+    "id": "hold-095",
+    "text": "联轴器温度偏高",
+    "kind": "单条",
+    "gold": "",
+    "method": "full",
+    "pred": "",
+    "correct": 1,
+    "expanded": 5
+  }
+]

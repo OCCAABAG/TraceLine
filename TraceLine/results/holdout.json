@@ -1,0 +1,50 @@
+{
+  "methods": {
+    "open": {
+      "n": 95,
+      "known": 60,
+      "answered": 95,
+      "hits": 60,
+      "wrong": 35,
+      "false": 35,
+      "correct": 60,
+      "accuracy": 63.16,
+      "recall": 100.0,
+      "coverage": 100.0,
+      "risk": 36.84,
+      "false_rate": 100.0,
+      "expanded": 8.98
+    },
+    "no_contrast": {
+      "n": 95,
+      "known": 60,
+      "answered": 61,
+      "hits": 60,
+      "wrong": 1,
+      "false": 1,
+      "correct": 94,
+      "accuracy": 98.95,
+      "recall": 100.0,
+      "coverage": 64.21,
+      "risk": 1.64,
+      "false_rate": 2.86,
+      "expanded": 8.98
+    },
+    "full": {
+      "n": 95,
+      "known": 60,
+      "answered": 60,
+      "hits": 60,
+      "wrong": 0,
+      "false": 0,
+      "correct": 95,
+      "accuracy": 100.0,
+      "recall": 100.0,
+      "coverage": 63.16,
+      "risk": 0.0,
+      "false_rate": 0.0,
+      "expanded": 8.98
+    }
+  },
+  "mapping_errors": {}
+}
